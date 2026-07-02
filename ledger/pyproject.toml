@@ -1,0 +1,10 @@
+[project]
+name = "ledger"
+version = "1.0.0"
+description = "A provably-correct double-entry money-movement core with a crash/retry/concurrency correctness harness"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]
